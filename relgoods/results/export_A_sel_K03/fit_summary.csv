@@ -1,0 +1,2 @@
+"variant","covariates","K","n","loglik","logpost","npar","BIC","ICL","min_eigen","max_grad"
+"A","woman age10 smoker walkalone sport2 sport3",3,2292,-47949.6542095248,-47950.7298543049,126,96874.1931088567,97919.4765078268,0.598892931960352,0.00731872282263001
