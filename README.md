@@ -7,7 +7,7 @@ application to the relational goods data presented in the article
 > scale models. Submitted to *Computational Statistics & Data Analysis*.
 
 The method itself is implemented in the R package
-[`ursmix`](https://CRAN.R-project.org/package=ursmix), available on CRAN. The scripts of this
+[`ursmix`](https://github.com/JuJacques/ursmix), available on GitHub and submitted to CRAN. The scripts of this
 repository use the file `ursmix.R` included in each folder, which is the version of the code used to
 produce the results of the article.
 
